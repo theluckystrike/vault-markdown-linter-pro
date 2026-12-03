@@ -1,0 +1,117 @@
+.vml-root {
+	display: flex;
+	flex-direction: column;
+	gap: 12px;
+}
+
+.vml-header {
+	display: flex;
+	justify-content: space-between;
+	align-items: baseline;
+	gap: 8px;
+}
+
+.vml-title {
+	margin: 0;
+}
+
+.vml-subtitle {
+	color: var(--text-muted);
+	font-size: var(--font-ui-smaller);
+}
+
+.vml-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-bottom: 12px;
+}
+
+.vml-banner {
+	padding: 8px 12px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	color: var(--text-muted);
+	font-size: var(--font-ui-small);
+}
+
+.vml-kpi-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+	gap: 8px;
+}
+
+.vml-kpi-card {
+	padding: 10px 12px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+	background: var(--background-secondary);
+}
+
+.vml-kpi-label {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.vml-kpi-value {
+	font-size: var(--font-ui-medium);
+	font-weight: 600;
+	margin-top: 4px;
+}
+
+.vml-note-list {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.vml-note-card {
+	padding: 10px 12px;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-m);
+}
+
+.vml-card-top {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: 8px;
+}
+
+.vml-card-meta {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+	margin-top: 4px;
+}
+
+.vml-badge {
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: var(--font-ui-smaller);
+	font-weight: 600;
+}
+
+.vml-badge-warn {
+	background: var(--color-orange);
+	color: var(--text-on-accent);
+}
+
+.vml-badge-error {
+	background: var(--color-red);
+	color: var(--text-on-accent);
+}
+
+.vml-diff {
+	margin-top: 8px;
+	padding: 8px;
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	font-size: var(--font-ui-smaller);
+	overflow-x: auto;
+}
+
+.vml-empty {
+	padding: 16px;
+	color: var(--text-muted);
+	text-align: center;
+}
