@@ -1,7 +1,7 @@
 {
 	"id": "vault-markdown-linter-pro",
 	"name": "Vault Markdown Linter Pro",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"minAppVersion": "1.13.4",
 	"description": "Local-first Markdown and YAML frontmatter style and link fixer with customizable rules, batch dry-run diff preview, and Pro folder-wide auto-fix and report export.",
 	"author": "Michael Lip",

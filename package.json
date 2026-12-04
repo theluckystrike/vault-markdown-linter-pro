@@ -1,6 +1,6 @@
 {
 	"name": "vault-markdown-linter-pro",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"private": true,
 	"description": "Local-first Markdown and YAML frontmatter style and link fixer with customizable rules, batch dry-run diff preview, and Pro folder-wide auto-fix and report export.",
 	"main": "main.js",
